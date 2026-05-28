@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Chat</title>
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+<body>
+  <div id="app" class="app-container">
+    <!-- Message Display Area -->
+    <div id="message-list" class="message-list">
+      <!-- Messages will be inserted here -->
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-area">
+      <textarea
+        id="message-input"
+        class="message-input"
+        placeholder="Type your message... (Enter to send, Shift+Enter for newline)"
+        rows="3"
+      ></textarea>
+      <div class="button-row">
+        <button id="send-btn" class="send-button">Send</button>
+        <button id="clear-btn" class="clear-button">Clear</button>
+      </div>
+    </div>
+
+    <!-- Error Display -->
+    <div id="error-display" class="error-display" style="display: none;"></div>
+
+    <!-- Loading Indicator -->
+    <div id="loading-indicator" class="loading-indicator" style="display: none;">
+      Waiting for response...
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
