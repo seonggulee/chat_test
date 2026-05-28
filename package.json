@@ -1,0 +1,24 @@
+{
+  "name": "claude-chat-app",
+  "version": "1.0.0",
+  "description": "Minimal chat application for Claude Code API",
+  "type": "module",
+  "main": "dist/index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "test": "tsx tests/claude-api-client.test.ts"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^28.0.3",
+    "jsdom": "^29.1.1",
+    "tsx": "^4.22.3",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
